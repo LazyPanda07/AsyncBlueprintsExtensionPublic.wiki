@@ -34,6 +34,17 @@
 ```Callback``` Called after task is completed. Delegate with ```Task``` as parameter
 
 
+## Make Async Task
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/164918578-868dcfb0-686d-4daf-aa57-19a00aef731c.png)
+### Parameters
+```Task Class``` Class reference of AsyncTask subclass  
+  
+```Outer``` Owner of the constructed async task
+### Output
+```Result``` AsyncTask object reference
+
+
 ## Stop tasks
 ### Syntax
 ![image](https://user-images.githubusercontent.com/40473939/164917190-af38b7db-2b19-40ba-b43c-cc0cf67a3460.png)
