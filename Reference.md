@@ -4,7 +4,7 @@
 ### Parameters
 ```Task``` Object reference of AsyncTask subclass  
   
-```Callback``` Delegate without parameters
+```Callback``` Called after task is completed. Delegate without parameters
 
 
 ## Run Stateful Async Task
@@ -13,7 +13,7 @@
 ### Parameters
 ```Task``` Object reference of AsyncTask subclass  
   
-```Callback``` Delegate with ```Task``` as parameter
+```Callback``` Called after task is completed. Delegate with ```Task``` as parameter
 
 
 ## Create And Run Stateless Async Task
@@ -22,5 +22,13 @@
 ### Parameters
 ```Task Class``` Class reference of AsyncTask subclass  
   
-```Callback``` Called after task is completed
+```Callback``` Called after task is completed. Delegate without parameters
  
+
+## Create and Run Stateful Async Task
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/164916953-84411fae-b8c9-487a-85f2-1b194aece2c2.png)
+### Paramters
+```Task Class``` Class reference of AsyncTask subclass  
+  
+```Callback``` Called after task is completed. Delegate with ```Task``` as parameter
