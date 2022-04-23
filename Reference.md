@@ -6,6 +6,16 @@
   
 ```Callback``` Delegate without parameters
 
+
+## Run Stateful Async Task
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/164916838-aad183c2-7d22-4f4a-897a-f6ae7c8bf65f.png)
+### Parameters
+```Task``` Object reference of AsyncTask subclass  
+  
+```Callback``` Delegate with ```Task``` as parameter
+
+
 ## Create And Run Stateless Async Task
 ### Syntax
 ![image](https://user-images.githubusercontent.com/40473939/164916254-f916f20a-643e-4177-9b0e-0186e8e07949.png)
