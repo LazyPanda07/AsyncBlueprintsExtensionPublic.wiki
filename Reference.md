@@ -44,6 +44,12 @@
 ### Output
 ```Result``` AsyncTask object reference
 
+## Run on Game Thread
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/164922529-675c4b55-0b85-46dc-acba-b875b978af14.png)
+### Parameters
+```Delegate``` Function that executes in main game thread
+
 
 ## Stop tasks
 ### Syntax
