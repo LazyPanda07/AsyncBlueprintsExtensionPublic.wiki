@@ -28,7 +28,12 @@
 ## Create and Run Stateful Async Task
 ### Syntax
 ![image](https://user-images.githubusercontent.com/40473939/164916953-84411fae-b8c9-487a-85f2-1b194aece2c2.png)
-### Paramters
+### Parameters
 ```Task Class``` Class reference of AsyncTask subclass  
   
 ```Callback``` Called after task is completed. Delegate with ```Task``` as parameter
+
+
+## Stop tasks
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/164917190-af38b7db-2b19-40ba-b43c-cc0cf67a3460.png)
