@@ -1,1 +1,12 @@
 Welcome to the AsyncBlueprintsExtensionPublic wiki!
+
+# How to use
+* Create new Blueprint class from one of async tasks classes. It depends on how long your task is execute.  
+Available classes is ```ShortAsyncTask```(uses thread pool), ```LongAsyncTask```(uses separate thread), ```InfiniteAsyncTask```(uses separate thread, repeatedly calls Execute method)  
+![image](https://user-images.githubusercontent.com/40473939/164915410-1fd732cf-2f74-4deb-b0ab-27cbdbedecb9.png)
+* Implement ```Execute``` method  
+![image](https://user-images.githubusercontent.com/40473939/164915546-ba0901aa-1a11-4949-96e2-105da5fee66b.png)
+* If you want to use ```Create And Run Stateless/Stateful Async Task``` you can also implement ```Initialization``` method to initialize task before run.
+* Now you can run your task by using one of next functions: ```Run Stateless Async Task```, ```Run Stateful Async Task```, ```Create and Run Stateless Async Task```, ```Create and Run Stateful Async Task``` (in ```Run Stateless Async Task```, ```Run Stateful Async Task``` functions you must save task variable that passes in this functions to prevent being garbage collected)
+* **IMPORTANT!** Before closing or stopping game you must call ```Stop Tasks```. It is important because you need to wait every task to prevent crash. You can call ```Stop Tasks``` in ```GameMode``` or if you making a multiplayer game in ```GameState``` in ```Event End Play```.  
+![image](https://user-images.githubusercontent.com/40473939/164915852-c4bc1b56-9258-4e1a-840f-211dc9d0d3cf.png)
