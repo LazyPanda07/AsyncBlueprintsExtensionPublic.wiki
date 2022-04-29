@@ -34,6 +34,27 @@
 ```Callback``` Called after task is completed. Delegate with ```Task``` as parameter
 
 
+## Run on Game Thread
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/164922529-675c4b55-0b85-46dc-acba-b875b978af14.png)
+### Parameters
+```Delegate``` Function that executes in main game thread
+
+
+## Sleep
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/165996775-fb9b0c8a-bfa5-4808-8f51-092326e03ad0.png)
+### Parameters
+```Seconds``` Block non-main thread for this number of seconds
+
+
+## Wait
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/165997060-406ce0bc-9502-41bc-845a-f14ed4e66469.png)
+### Parameters
+```Seconds``` Block non-main thread for this number of seconds
+
+
 ## Make Async Task
 ### Syntax
 ![image](https://user-images.githubusercontent.com/40473939/164918578-868dcfb0-686d-4daf-aa57-19a00aef731c.png)
@@ -43,12 +64,6 @@
 ```Outer``` Owner of the constructed async task
 ### Output
 ```Result``` AsyncTask object reference
-
-## Run on Game Thread
-### Syntax
-![image](https://user-images.githubusercontent.com/40473939/164922529-675c4b55-0b85-46dc-acba-b875b978af14.png)
-### Parameters
-```Delegate``` Function that executes in main game thread
 
 
 ## Stop tasks
