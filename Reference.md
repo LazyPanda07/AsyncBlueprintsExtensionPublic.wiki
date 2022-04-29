@@ -55,6 +55,19 @@
 ```Seconds``` Block non-main thread for this number of seconds
 
 
+## Get Current Thread Id
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/165997229-dc27b58a-d6c2-49ce-9768-26f3ab36057c.png)
+### Output
+```Thread Id``` Current thread id
+
+## Get Current Thread Name
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/165997366-0a92381f-5d28-4139-af2d-bd221d9c0d5b.png)
+### Output
+```Thread Name``` Current thread name. May returns empty string if thread has no name
+
+
 ## Make Async Task
 ### Syntax
 ![image](https://user-images.githubusercontent.com/40473939/164918578-868dcfb0-686d-4daf-aa57-19a00aef731c.png)
