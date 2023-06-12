@@ -23,7 +23,7 @@
 ```Task Class``` Class reference of AsyncTask subclass  
   
 ```Callback``` Called after task is completed. Delegate without parameters
- 
+
 
 ## Create and Run Stateful Async Task
 ### Syntax
@@ -32,6 +32,19 @@
 ```Task Class``` Class reference of AsyncTask subclass  
   
 ```Callback``` Called after task is completed. Delegate with ```Task``` as parameter
+
+
+## Create Async Task
+### Syntax
+![image](https://github.com/LazyPanda07/AsyncBlueprintsExtensionPublic/assets/40473939/73b8d0c6-91b9-43bf-acdc-2cf612c763fa)
+### Parameters
+```Class``` Class reference of AsyncTask subclass\
+\
+```Outer``` Owner of the constructed async task\
+### Output
+```Result``` AsyncTask object reference
+### Notes
+Works same way as ```Construct Object from Class```
 
 
 ## Run on Game Thread
@@ -61,6 +74,7 @@
 ### Output
 ```Thread Id``` Current thread id
 
+
 ## Get Current Thread Name
 ### Syntax
 ![image](https://user-images.githubusercontent.com/40473939/165997366-0a92381f-5d28-4139-af2d-bd221d9c0d5b.png)
@@ -77,8 +91,10 @@
 ```Outer``` Owner of the constructed async task
 ### Output
 ```Result``` AsyncTask object reference
+### Notes
+Deprecated, use [Create Async Task](https://github.com/LazyPanda07/AsyncBlueprintsExtensionPublic/wiki/Reference#create-async-task)
 
 
 ## Stop tasks
 ### Syntax
-![image](https://user-images.githubusercontent.com/40473939/164917190-af38b7db-2b19-40ba-b43c-cc0cf67a3460.png)
+![image](https://github.com/LazyPanda07/AsyncBlueprintsExtensionPublic/assets/40473939/38a676c5-d74e-4fda-b170-3aaffa6c4eff)
