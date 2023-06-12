@@ -34,6 +34,24 @@
 ```Callback``` Called after task is completed. Delegate with ```Task``` as parameter
 
 
+## Run Stateful Async Task with Manager
+### Syntax
+![image](https://github.com/LazyPanda07/AsyncBlueprintsExtensionPublic/assets/40473939/590fd497-e818-4f43-854b-05b7fd2c978e)
+### Parameters
+```Task``` Object reference of AsyncTask subclass  
+  
+```Callback``` Called after task is completed. Delegate with ```Task``` as parameter
+
+
+## Run Stateless Async Task with Manager
+### Syntax
+![image](https://github.com/LazyPanda07/AsyncBlueprintsExtensionPublic/assets/40473939/817788e9-b72d-4e00-8a96-8278d3d8f8d2)
+### Parameters
+```Task``` Object reference of AsyncTask subclass  
+  
+```Callback``` Called after task is completed. Delegate without parameters
+
+
 ## Create Async Task
 ### Syntax
 ![image](https://github.com/LazyPanda07/AsyncBlueprintsExtensionPublic/assets/40473939/73b8d0c6-91b9-43bf-acdc-2cf612c763fa)
@@ -92,7 +110,7 @@ Works same way as ```Construct Object from Class```
 ### Output
 ```Result``` AsyncTask object reference
 ### Notes
-Deprecated, use [Create Async Task](https://github.com/LazyPanda07/AsyncBlueprintsExtensionPublic/wiki/Reference#create-async-task)
+**Deprecated**, use [Create Async Task](https://github.com/LazyPanda07/AsyncBlueprintsExtensionPublic/wiki/Reference#create-async-task)
 
 
 ## Stop tasks
