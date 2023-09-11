@@ -3,6 +3,7 @@
 
 ## Outer
 Outer is a object that prevent async tasks for being garbage collected. Any async task can be run or create with ```Async Task Manager```, that manager is singleton and exist all game time. If your task may exist without other objects you can set Outer of task to ```Async Task Manager```.\
+If outer implements ```GetWorld``` such as any spawned ```Actor``` async task can interact with world(spawn or get actor or get access to ```GameInstance```).\
 ![image](https://github.com/LazyPanda07/AsyncBlueprintsExtensionPublic/assets/40473939/b5de2ca5-604f-4092-be42-1cc86ef45f97)
 
 
