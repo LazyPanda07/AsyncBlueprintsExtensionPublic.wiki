@@ -116,3 +116,10 @@ Works same way as ```Construct Object from Class```
 ## Stop tasks
 ### Syntax
 ![image](https://github.com/LazyPanda07/AsyncBlueprintsExtensionPublic/assets/40473939/38a676c5-d74e-4fda-b170-3aaffa6c4eff)
+
+
+## Is World Available
+### Syntax
+![image](https://github.com/LazyPanda07/AsyncBlueprintsExtensionPublic/assets/40473939/c277cb01-744a-4441-9b08-8379d876abe2)
+### Output
+```Return Value``` Returns true if async task can interact with world. Most world functions(GetAllActorsOfClass, SpawnActorFromClass) must be called in game thread
